@@ -1,0 +1,13 @@
+[package]
+name = "park-e2e"
+version.workspace = true
+edition.workspace = true
+
+# This crate is test-only — no lib or bin targets
+[[test]]
+name = "site"
+path = "tests/site.rs"
+
+[dev-dependencies]
+playwright-rs = "0.11"
+tokio = { version = "1", features = ["full"] }

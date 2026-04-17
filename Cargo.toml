@@ -1,6 +1,13 @@
-[package]
-name = "park"
+[workspace]
+resolver = "3"
+members = [
+    "crates/web",
+    "crates/common",
+    "crates/e2e",
+]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
-
-[dependencies]
+license = "MIT"
+repository = "https://github.com/mister-sunny-side/park"

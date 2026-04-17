@@ -1,0 +1,7 @@
+color_primary = "#2563eb"
+color_bg = "#fafafa"
+color_text = "#1a1a1a"
+color_accent = "#f59e0b"
+font_body = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+font_heading = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+spacing_unit = "1rem"
